@@ -1,0 +1,8 @@
+{
+  "name": "wempydyoctakoto",
+  "description": "Website affiliate Shopee yang responsif, ceria, dan interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
